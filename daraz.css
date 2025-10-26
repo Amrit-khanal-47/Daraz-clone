@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: none;
+}
+
+.navbar{
+    color:#ffffff;
+    background-color: #f76707; 
+}
+
+.row1{
+
+    height: 40px;
+    display:flex;
+    align-items: center;
+    font-size: 12px;
+
+}
+
+.row1 p{
+    margin:10px;
+}
+
+.row2{
+    height:50px;
+    color:#ffffff;
+    background-color: #f76707;  
+    display:flex;
+  align-items: center;
+  justify-content: space-evenly;
+   
+}
+
+.logo{
+    margin-left: 10px;
+    width: 120px;
+    height: 50px;
+    background-image: url("logo.png ");
+    background-size: cover;
+}
+
+.txt{
+    height: 40px;
+    width: 750px;
+   
+    background-color: white;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    border-radius: 10px;
+    border: none;
+}
+.searchbar{
+    display: flex;
+    border: none;
+    
+  
+}
+.searchbar input{
+    width: 680px;
+    border: none;
+    font-size: medium;
+    
+} 
+.search{
+  
+    height: 30px;
+    width: 50px;
+    color: #f76707;
+    background-color: #ffe1d2;
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    border-radius: 10px;
+    margin-right: 10px;
+    border: none;
+}
+ .login{
+    width:150px;
+    height: 40px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-weight: 700;
+    
+ }
+.globe{
+    width: 80px;
+    height: 40px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.pannel{
+  width: 1270px;
+ height: 370px;
+ margin: 10px 0px 0px 130px;
+ display: flex;
+ justify-content: space-evenly;
+ }
+
+
+.box1{
+    height: 370px;
+    width: 230px;
+ 
+    border-radius: 10px 
+   
+}
+.box1 p{
+    margin: 15px;
+    color: #757575;
+    font-size: small;
+}
+ 
+.box2{
+    height: 370px;
+    width: 1000px;
+    background-color: pink;
+    background-image: url("darz.jpg");
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.pic{
+    height :200px;
+    width: 1270px;
+    margin: 10px 0px 0px 130px;
+    background-image: url("box.png");
+    background-size: cover;
+}
+
+.shop-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7ee;
+  }
+  
+  
+  
+  .box{
+    height: 200px;
+    width: 12%;
+    background-color: whitesmoke;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+  
+  }
+  .box-image{
+    height: 80%;
+    background-size: cover;
+    background-repeat: no-repeat;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  }
+  .boxcontent{
+  height: 100%;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  }
+ 
